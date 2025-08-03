@@ -1,0 +1,3 @@
+Backend ➔ uvicorn main:app --reload
+
+Frontend ➔ Run npm run dev or vite normally.
